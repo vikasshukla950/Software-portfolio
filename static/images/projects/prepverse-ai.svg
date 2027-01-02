@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222" stroke-opacity=".15" stroke-width="2"/></pattern></defs>
+<rect width="800" height="360" fill="#ff6b9d"/><rect width="800" height="360" fill="url(#grid)"/>
+<rect x="40" y="48" width="720" height="264" rx="8" fill="#fff9e8" stroke="#111" stroke-width="5"/>
+<path d="M40 92H760" stroke="#111" stroke-width="5"/>
+<g stroke="#111" stroke-width="3"><circle cx="65" cy="70" r="7" fill="#ff6b9d"/><circle cx="88" cy="70" r="7" fill="#f5c518"/><circle cx="111" cy="70" r="7" fill="#00d4ff"/></g>
+<text x="76" y="171" font-family="Arial,sans-serif" font-size="43" font-weight="bold" fill="#111">PrepVerse AI</text>
+<text x="78" y="214" font-family="monospace" font-size="24" fill="#333">Interview Preparation</text>
+<g stroke="#111" stroke-width="4"><rect x="78" y="244" width="114" height="22" fill="#f5c518"/><rect x="207" y="244" width="72" height="22" fill="#ff6b9d"/></g>
+</svg>
